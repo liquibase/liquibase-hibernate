@@ -10,7 +10,7 @@
 
     <groupId>org.liquibase.ext</groupId>
     <artifactId>liquibase-hibernate6</artifactId>
-    <version>5.0.4-SNAPSHOT</version>
+    <version>5.0.5-SNAPSHOT</version>
 
     <name>Liquibase Hibernate Integration</name>
     <description>Liquibase extension for hibernate integration including generating changesets based on changed
@@ -71,9 +71,9 @@
     </ciManagement>
 
     <properties>
-        <hibernate.version>6.6.55.Final</hibernate.version>
+        <hibernate.version>6.6.59.Final</hibernate.version>
         <spring.version>6.2.19</spring.version>
-        <liquibase.version>5.0.4</liquibase.version>
+        <liquibase.version>5.0.5</liquibase.version>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
     </properties>
